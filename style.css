@@ -1,0 +1,83 @@
+•⁠  ⁠{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background: white;
+  padding: 40px;
+  width: 450px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(79, 10, 176, 0.05);
+  text-align: center;
+}
+
+h1 {
+  font-size: 25px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  margin-bottom: 15px;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #111;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.weather {
+  margin-top: 25px;
+}
+
+.temp {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.description {
+  text-transform: capitalize;
+  color: #666;
+  margin-top: 5px;
+}
+
+.details {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #888;
+}
+
+.error {
+  margin-top: 15px;
+  color: red;
+}
+.weather img {
+  width: 80px;
+  margin-bottom: 10px;
+}
